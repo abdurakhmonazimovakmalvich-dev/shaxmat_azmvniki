@@ -1,0 +1,275 @@
+# CHESS ARENA — PREMIUM CHESS PLATFORM
+## PHASE 1: COMPLETE FRONTEND FOUNDATION
+
+Act as an elite senior frontend engineer, UI/UX designer, and software architect.
+
+Build Phase 1 of a premium chess gaming platform called CHESS ARENA.
+
+The platform must have an original design inspired by the quality of premium chess platforms such as Chess.com and Lichess.
+
+IMPORTANT: Do not copy their exact layouts, logos, branding, or copyrighted assets.
+
+# 1. PROJECT IDENTITY
+
+Application name: CHESS ARENA
+
+Primary language: UZBEK (Uzbek Latin alphabet).
+
+Design system: DARK PREMIUM.
+
+Brand personality:
+- Premium
+- Modern
+- Competitive
+- Elegant
+- Professional
+- Minimalistic
+
+All visible interface text must be in natural Uzbek.
+
+Examples:
+- Play → O'ynash
+- Online Players → Onlayn o'yinchilar
+- Leaderboard → Reyting
+- Puzzles → Shaxmat masalalari
+- Game History → O'yinlar tarixi
+- Settings → Sozlamalar
+- Profile → Profil
+
+Do not mix English and Uzbek in the user interface. Technical code identifiers may remain in English.
+
+# 2. COLOR SYSTEM
+
+Create a consistent premium dark theme.
+
+Suggested palette:
+
+- Main background: #0B0F0E
+- Secondary background: #111816
+- Card background: #151D19
+- Primary green: #16A34A
+- Accent green: #22C55E
+- Main text: #F5F7F5
+- Secondary text: #94A39A
+- Borders: #26332C
+- Chessboard light: #EEEED2
+- Chessboard dark: #769656
+
+Use green as the main action color.
+
+Avoid excessive gradients, bright neon colors, and unnecessary visual effects.
+
+# 3. TECHNOLOGY
+
+Use:
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+- React Router
+- chess.js
+- React Chessboard
+
+Use reusable components and a scalable architecture.
+
+# 4. MAIN DASHBOARD
+
+Create a premium dashboard with:
+
+LEFT SIDEBAR:
+- CHESS ARENA logo
+- Bosh sahifa
+- O'ynash
+- Kompyuterga qarshi
+- Onlayn o'yin
+- Shaxmat masalalari
+- O'yinlar tarixi
+- Reyting
+- Do'stlar
+- Sozlamalar
+
+TOP HEADER:
+- Search bar
+- Notifications
+- User avatar
+- Username
+- Profile dropdown
+
+MAIN CONTENT:
+- Welcome section
+- Quick play buttons
+- Play against AI card
+- Online multiplayer card
+- Daily chess puzzle
+- Recent games
+- Player statistics
+- Popular players
+
+RIGHT SIDEBAR:
+- Online players
+- Friends activity
+- Daily challenges
+
+# 5. CHESS GAME PAGE
+
+Create a professional chess playing interface.
+
+Layout:
+- Large chessboard in the center.
+- Opponent information above the board.
+- Current player information below.
+- Move history on the right.
+- Chess clock for both players.
+- Captured pieces.
+- Game controls.
+
+Chessboard requirements:
+- 8x8 board.
+- Beautiful chess pieces.
+- Drag and drop.
+- Legal move highlighting.
+- Last move highlighting.
+- Check highlighting.
+- Board coordinates.
+- Responsive sizing.
+- Board themes.
+
+Implement actual legal chess moves using chess.js.
+
+Do not create a static chessboard mockup.
+
+# 6. AUTHENTICATION PAGES
+
+Create:
+- Login page.
+- Registration page.
+- Forgot password page.
+
+Use premium dark design.
+
+All labels, errors, buttons, and validation messages must be in Uzbek.
+
+For Phase 1, create the frontend interfaces and validation states. Do not pretend authentication is connected to a backend yet.
+
+# 7. ADDITIONAL PAGES
+
+Create polished frontend foundations for:
+
+- O'yinlar tarixi
+- Shaxmat masalalari
+- Reyting jadvali
+- O'yinchi profili
+- Do'stlar
+- Sozlamalar
+
+Each page must have a consistent visual language.
+
+# 8. INTERACTIONS
+
+Implement:
+- Sidebar navigation.
+- Responsive mobile navigation.
+- Dropdown menus.
+- Modal dialogs.
+- Tabs.
+- Search interface.
+- Notifications UI.
+- Profile menu.
+- Theme settings.
+- Chessboard interactions.
+- Smooth page transitions.
+
+All visible buttons must either work or clearly indicate that their functionality will be implemented in a later phase.
+
+Do not create fake backend functionality.
+
+# 9. ANIMATIONS
+
+Use Framer Motion for:
+- Page transitions.
+- Sidebar animations.
+- Modal appearance.
+- Hover effects.
+- Card interactions.
+- Loading states.
+
+Keep animations smooth and professional.
+
+# 10. RESPONSIVENESS
+
+Support:
+- Desktop.
+- Laptop.
+- Tablet.
+- Mobile.
+
+On mobile:
+- Use compact navigation.
+- Optimize the chessboard size.
+- Avoid horizontal scrolling.
+- Keep important game controls accessible.
+
+# 11. CODE ARCHITECTURE
+
+Organize the code into:
+
+src/
+  components/
+    layout/
+    chess/
+    dashboard/
+    common/
+  pages/
+  hooks/
+  utils/
+  types/
+  assets/
+  styles/
+  router/
+
+Use reusable components and clean TypeScript.
+
+# 12. QUALITY REQUIREMENTS
+
+- No unnecessary duplicated code.
+- No broken imports.
+- No console errors.
+- No fake interactions.
+- No placeholder buttons without clear behavior.
+- Consistent spacing and typography.
+- Accessible controls.
+- Proper loading and error states.
+- Clean responsive layouts.
+
+# 13. DEVELOPMENT WORKFLOW
+
+First inspect the existing project.
+
+Then:
+1. Prepare the architecture.
+2. Install required dependencies.
+3. Configure Tailwind CSS.
+4. Create the design system.
+5. Create reusable layout components.
+6. Build the dashboard.
+7. Build the chess game page.
+8. Build the remaining frontend pages.
+9. Implement navigation.
+10. Test responsiveness and interactions.
+
+Do not attempt to build the entire backend in this phase.
+
+Do not stop after generating a plan. Actually create the files and implement the application.
+
+At the end:
+- Run the application.
+- Fix TypeScript errors.
+- Fix build errors.
+- Test all routes.
+- Verify mobile responsiveness.
+
+Start implementing PHASE 1 now.
+
+The final result must look like a premium, professional chess platform with a completely Uzbek-language interface. 
